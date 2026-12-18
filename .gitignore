@@ -1,0 +1,5 @@
+# Full-size phone photos. Resize to ~1600 px before moving them into docs/images/
+raw-photos/
+
+# macOS
+.DS_Store
